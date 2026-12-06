@@ -1,0 +1,8 @@
+{% if not config.extra.no_custom_search %}
+{#- 自带 MiniSearch 搜索：按钮在页眉，弹层由 javascripts/search.js 注入 -#}
+<button class="bmk-search-btn" type="button" data-bmk-search aria-label="全站搜索">
+  <span class="bmk-search-btn__icon" aria-hidden="true">⌕</span>
+  <span class="bmk-search-btn__label">搜索</span>
+  <kbd>Ctrl K</kbd>
+</button>
+{% endif %}

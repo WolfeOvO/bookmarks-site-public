@@ -1,0 +1,471 @@
+# Zensical 正式单站构建（nav.example.com）
+# ⚠️ 本文件由 scripts/gen_zpreview_config.py 从 mkdocs.yml 自动生成，不要手改。
+site_name: 储物间
+site_url: !ENV [SITE_URL, 'https://nav.example.com/']
+site_description: 个人自托管的网络资源索引 —— Minecraft、代理工具、地图、网盘、百科书架，以及小帅与奶酪的公开书签合集。
+site_author: 储物间
+copyright: 个人自托管的资源索引 · 外部内容版权归原作者，与所收录站点无隶属关系。
+
+docs_dir: docs
+site_dir: zpreview-site
+# 归档与项目详情的原生导航在构建前按实际页面与主目录生成。
+
+use_directory_urls: true
+
+theme:
+  name: material
+  variant: modern
+  language: zh
+  features:
+    - announce.dismiss
+    - content.code.annotate
+    - content.code.copy
+    - content.code.select
+    - content.footnote.tooltips
+    - content.tabs.link
+    - content.tooltips
+    - navigation.footer
+    - navigation.indexes
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.path
+    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: lucide/sun-moon
+        name: 切换到浅色模式
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: lucide/sun
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: lucide/moon
+        name: 跟随系统
+
+# Official Zensical search and tags.
+plugins:
+  - tags
+# Keep existing content parsing and native Markdown components.
+
+markdown_extensions:
+  - meta
+  - def_list
+  - admonition
+  # Material 的图标短代码（:octicons-*/:material-*:）需要 emoji 扩展
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - sane_lists
+  - toc:
+      permalink: true
+      toc_depth: 6
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences
+
+extra_css: []
+
+extra_javascript:
+  - path: javascripts/dl-options.js
+  - path: javascripts/proxy_realtime.js
+    type: module
+extra: {}
+
+nav:
+  - 首页: index.md
+  - 游戏导航: games/others.md
+  - 代理工具:
+      - proxies.md
+      - 项目名称索引: proxies-index.md
+      - 客户端:
+          - 桌面客户端:
+              - 分类总览: proxies/desktop.md
+              - "Clash Verge Rev": proxies/d/clash-verge-rev.md
+              - "Sparkle": proxies/d/sparkle.md
+              - "Clash Nyanpasu": proxies/d/clash-nyanpasu.md
+              - "v2rayN": proxies/d/v2rayn.md
+              - "FlClash": proxies/d/flclash.md
+              - "Pandora-Box": proxies/d/pandora-box.md
+              - "GUI.for.Clash": proxies/d/gui-for-clash.md
+              - "Clash Mi": proxies/d/clash-mi.md
+              - "ClashTUI": proxies/d/clashtui.md
+              - "FlyClash": proxies/d/flyclash.md
+              - "Koala Clash": proxies/d/koala-clash.md
+              - "Stelliberty": proxies/d/stelliberty.md
+              - "FlClashX": proxies/d/flclashx.md
+              - "Bettbox": proxies/d/bettbox.md
+              - "GoclashZ": proxies/d/goclashz.md
+              - "Zephyr": proxies/d/zephyr.md
+              - "SlothClash": proxies/d/slothclash.md
+              - "Flowvy": proxies/d/flowvy.md
+              - "CatBar": proxies/d/catbar.md
+              - "ClashBar": proxies/d/clashbar.md
+              - "ClashMac": proxies/d/clashmac.md
+              - "KumoApp": proxies/d/kumoapp.md
+              - "Swihomo": proxies/d/swihomo.md
+              - "NekoBox for PC": proxies/d/nekobox-pc.md
+              - "Throne": proxies/d/throne.md
+              - "GUI.for.SingBox": proxies/d/gui-for-singbox.md
+              - "OneBox": proxies/d/onebox.md
+              - "Carton": proxies/d/carton.md
+              - "FlowZ": proxies/d/flowz.md
+              - "IRBox": proxies/d/irbox.md
+              - "Happ Proxy": proxies/d/happ-desktop.md
+              - "OneXray": proxies/d/onexray.md
+              - "Hiddify": proxies/d/hiddify.md
+              - "v2rayA": proxies/d/vraya.md
+              - "Shadowsocks for Windows": proxies/d/shadowsocks-windows.md
+              - "Shadowsocks-Qt5": proxies/d/shadowsocks-qt5.md
+              - "ShadowsocksX-NG": proxies/d/shadowsocksx-ng.md
+              - "Outline Client": proxies/d/outline-client.md
+              - "Invisible Man XRay": proxies/d/invisibleman-xray.md
+              - "Furious": proxies/d/furious.md
+              - "Qv2ray": proxies/d/qv2ray.md
+              - "Netch": proxies/d/netch.md
+              - "Nekoray": proxies/d/nekoray.md
+              - "V2rayU": proxies/d/v2rayu.md
+              - "Sudoku Desktop": proxies/d/sudoku-desktop.md
+              - "Singboard": proxies/d/singboard.md
+              - "Sing-Box Windows": proxies/d/singbox-windows.md
+              - "XrayUI": proxies/d/xrayui.md
+              - "Clash Verge (legacy)": proxies/d/clash-verge-legacy.md
+              - "Clash Party": proxies/d/mihomo-party-org-clash-party.md
+              - "clashN": proxies/d/2dust-clashn.md
+              - "ClashX Meta": proxies/d/metacubex-clashx-meta.md
+              - "mihoro": proxies/d/spencerwooo-mihoro.md
+              - "Swell Proxy": proxies/d/yaog6700-bit-swell-proxy.md
+              - "Singboard for Mac": proxies/d/okunvei-singboard-for-mac.md
+              - "Clash Xiaoy": proxies/d/aimy1-clash-xiaoy.md
+              - "Pure Clash": proxies/d/prime-zt-pure-clash.md
+              - "SingCast": proxies/d/mapleafgo-singcast.md
+              - "SingBoxClient": proxies/d/daodao97-singboxclient.md
+              - "Rover": proxies/d/roverlab-rover.md
+              - "ClashMax": proxies/d/marvinli001-clashmax.md
+              - "ZenClash": proxies/d/haiwenzhang-zenclash.md
+              - "Serylane": proxies/d/cmmuu-serylane.md
+              - "Chimera": proxies/d/mfsga-chimera.md
+              - "ClashSharp": proxies/d/water-run-clashsharp.md
+              - "Multik Sila": proxies/d/mrmultik-multik-sila.md
+              - "Qsing-box": proxies/d/nextincn-qsing-box.md
+              - "Mellow": proxies/d/mellow-io-mellow.md
+              - "MConnect / Mundo Connect": proxies/d/mconnect.md
+              - "Diodos": proxies/d/devi766-diodos.md
+              - "AnyPortal": proxies/d/anyportal-anyportal.md
+              - "V2RayXS": proxies/d/tzmax-v2rayxs.md
+              - "GoXRay": proxies/d/goxray-desktop.md
+              - "GorzRay": proxies/d/ketetefid-gorzray.md
+              - "Kitty Pro": proxies/d/fagao-ai-kitty-pro.md
+              - "Lumen KVN": proxies/d/krambovic-lumen.md
+          - Android:
+              - 分类总览: proxies/android.md
+              - "SagerNet": proxies/d/matsuri-sagernet.md
+              - "Clash Meta for Android": proxies/d/cmfa.md
+              - "v2rayNG": proxies/d/v2rayng.md
+              - "NekoBox for Android": proxies/d/nekobox-android.md
+              - "NekoBoxF": proxies/d/nekobox-fork.md
+              - "Karing": proxies/d/karing.md
+              - "Exclave": proxies/d/exclave.md
+              - "ClashFest": proxies/d/clashfest.md
+              - "FlyClash Android": proxies/d/flyclash-android.md
+              - "MonadBox": proxies/d/monadbox.md
+              - "YumeBox": proxies/d/yumebox.md
+              - "MikuBox for Android": proxies/d/mikubox.md
+              - "AsteriskMETA": proxies/d/asteriskmeta.md
+              - "SlClash": proxies/d/slclash.md
+              - "KunBox": proxies/d/kunbox.md
+              - "Xray GUI": proxies/d/xray-gui-android.md
+              - "VX": proxies/d/vx.md
+              - "Sudoku Android": proxies/d/sudoku-android.md
+              - "Shadowsocks for Android": proxies/d/shadowsocks-android.md
+              - "Husi": proxies/d/husi.md
+              - "Surfboard": proxies/d/surfboard.md
+              - "sing-box clients (SFA / SFI / SFM)": proxies/d/singbox-clients.md
+              - "WhiteVPN": proxies/d/whitedns-whitevpn.md
+              - "Meow for Android": proxies/d/meow-rs-meow-android.md
+              - "AsteriskBOX": proxies/d/asterisk4magisk-asteriskbox.md
+              - "LxBox": proxies/d/leadaxe-lxbox.md
+              - "ZedSecure": proxies/d/cluvexstudio-zedsecure.md
+              - "Sing-Box Android (xinggaoya)": proxies/d/xinggaoya-sing-box-windows-android.md
+              - "SimpleXray": proxies/d/lhear-simplexray.md
+              - "KeqDroid": proxies/d/lemonochka-keqdroid.md
+              - "AsteriskNG": proxies/d/asterisk4magisk-asteriskng.md
+              - "Matsuri": proxies/d/matsuridayo-matsuri.md
+              - "InsightBox": proxies/d/insightbox.md
+              - "Diodos Android": proxies/d/devi766-diodos-android.md
+              - "Bedlam": proxies/d/0xsvv-bedlam.md
+          - Apple 平台:
+              - 分类总览: proxies/apple.md
+              - "Shadowrocket": proxies/d/shadowrocket.md
+              - "Loon": proxies/d/loon.md
+              - "Quantumult X": proxies/d/quantumult-x.md
+              - "Stash": proxies/d/stash.md
+              - "Egern": proxies/d/egern.md
+              - "Pharos Pro": proxies/d/pharos-pro.md
+              - "Surge": proxies/d/surge.md
+              - "Streisand": proxies/d/streisand.md
+              - "Anywhere": proxies/d/anywhere.md
+              - "Everywhere": proxies/d/everywhere.md
+              - "Connect Now": proxies/d/connect-now.md
+              - "Clash [2026]": proxies/d/clash-2026.md
+              - "Nextin": proxies/d/nextin.md
+              - "V2Box": proxies/d/v2box.md
+              - "Potatso": proxies/d/potatso.md
+              - "LinkClashX": proxies/d/linkclashx.md
+              - "Rabbit Hole": proxies/d/rabbit-hole.md
+              - "sing-box for Apple (Elziy)": proxies/d/elziy-sing-box-for-apple.md
+              - "ProxyCat": proxies/d/mmitsuha-proxycat.md
+              - "Kitsunebi": proxies/d/kitsunebi.md
+              - "Clash Lite": proxies/d/clash-lite.md
+              - "incy": proxies/d/incy.md
+              - "Tunna": proxies/d/tunna.md
+              - "Loon Lite": proxies/d/loon-lite.md
+              - "Stash for Mac": proxies/d/stash-mac.md
+              - "meow": proxies/d/meow-rs-meow-ios.md
+              - "Happ for TV": proxies/d/happ-tvos.md
+          - HarmonyOS 与 SteamOS:
+              - 分类总览: proxies/special.md
+              - "ClashBox": proxies/d/clashbox.md
+              - "DeckyClash": proxies/d/deckyclash.md
+              - "ToMoon": proxies/d/tomoon.md
+              - "NekoBox4Harmony": proxies/d/xiaoli8571-nekobox4harmony.md
+              - "Paws": proxies/d/richerfu-paws.md
+              - "ClashMeta for HarmonyOS (legacy)": proxies/d/clashmeta-harmony-legacy.md
+      - 路由与核心:
+          - 路由器代理工具:
+              - 分类总览: proxies/router.md
+              - "OpenClash": proxies/d/openclash.md
+              - "Nikki": proxies/d/nikki.md
+              - "Momo": proxies/d/momo.md
+              - "PassWall": proxies/d/passwall.md
+              - "PassWall2": proxies/d/passwall2.md
+              - "HomeProxy": proxies/d/homeproxy.md
+              - "NekoBox for OpenWrt": proxies/d/openwrt-nekobox.md
+              - "FullCombo Shark": proxies/d/fchomo.md
+              - "SSClash": proxies/d/ssclash.md
+              - "OpenWrt Clashoo": proxies/d/clashoo.md
+              - "v2rayA for OpenWrt": proxies/d/v2raya-openwrt.md
+              - "Neko for OpenWrt": proxies/d/openwrt-neko.md
+              - "luci-app-bypass": proxies/d/luci-bypass.md
+              - "ShadowSocksR Plus+": proxies/d/ssr-plus.md
+              - "fancyss": proxies/d/fancyss.md
+              - "ASUSWRT Merlin XrayUI": proxies/d/merlin-xrayui.md
+              - "vClash (Asuswrt-Merlin)": proxies/d/vclash.md
+              - "ShellCrash": proxies/d/shellcrash.md
+              - "HelloWorld (luci-app-vssr)": proxies/d/helloworld-vssr.md
+              - "MerlinClash2": proxies/d/merlinclash2.md
+              - "luci-app-xray": proxies/d/yichya-luci-app-xray.md
+              - "openwrt-xray": proxies/d/yichya-openwrt-xray.md
+          - Android Root 模块:
+              - 分类总览: proxies/root.md
+              - "Box for Root": proxies/d/box-for-root.md
+              - "Box4Magisk": proxies/d/box4magisk.md
+              - "Box for Android": proxies/d/box-for-android.md
+              - "Surfing": proxies/d/surfing.md
+              - "akashaProxy": proxies/d/akashaproxy.md
+              - "Clash MIX": proxies/d/clash-mix.md
+              - "Maodie Launcher": proxies/d/maodie-launcher.md
+              - "Xray4Magisk": proxies/d/xray4magisk.md
+              - "NetProxy": proxies/d/fanju6-netproxy-magisk.md
+              - "Xray_For_Magisk": proxies/d/e7kmbb-xray-for-magisk.md
+          - 代理核心:
+              - 分类总览: proxies/core.md
+              - "Mihomo": proxies/d/mihomo-core.md
+              - "sing-box": proxies/d/singbox-core.md
+              - "Xray-core": proxies/d/xray-core.md
+              - "V2Fly": proxies/d/v2fly.md
+              - "Trojan": proxies/d/trojan.md
+              - "Hysteria 2": proxies/d/hysteria.md
+              - "Shadowsocks Rust": proxies/d/shadowsocks-rust.md
+              - "Shadowsocks C": proxies/d/shadowsocks-c.md
+              - "NaïveProxy": proxies/d/naiveproxy.md
+              - "TUIC": proxies/d/tuic.md
+              - "dae": proxies/d/dae.md
+              - "GOST (Go)": proxies/d/ginuerzh-gost.md
+              - "GOST v3": proxies/d/go-gost-gost.md
+              - "Mieru": proxies/d/enfein-mieru.md
+              - "AnyTLS": proxies/d/anytls-anytls-go.md
+              - "ShadowTLS": proxies/d/ihciah-shadow-tls.md
+              - "Trojan-Go": proxies/d/p4gefau1t-trojan-go.md
+              - "Leaf": proxies/d/eycorsican-leaf.md
+              - "meow-rs": proxies/d/meow-rs-meow-rs.md
+              - "go-shadowsocks2": proxies/d/shadowsocks-go-shadowsocks2.md
+      - 配套资源:
+          - VPN 与隧道工具:
+              - 分类总览: proxies/tunnel.md
+              - "Brook": proxies/d/txthinking-brook.md
+              - "Wireproxy": proxies/d/windtf-wireproxy.md
+              - "WireGuard Go": proxies/d/wireguard-wireguard-go.md
+              - "WireGuard for Android": proxies/d/wireguard-wireguard-android.md
+              - "WireGuard for Apple": proxies/d/wireguard-wireguard-apple.md
+              - "OpenVPN": proxies/d/openvpn-openvpn.md
+              - "OpenVPN for Android": proxies/d/schwabe-ics-openvpn.md
+              - "Oblivion": proxies/d/bepass-org-oblivion.md
+              - "Oblivion Desktop": proxies/d/bepass-org-oblivion-desktop.md
+              - "Passepartout": proxies/d/partout-io-passepartout.md
+              - "Orbot": proxies/d/guardianproject-orbot-android.md
+          - 浏览器代理扩展:
+              - 分类总览: proxies/browser.md
+              - "FoxyProxy": proxies/d/foxyproxy-browser-extension.md
+              - "ZeroOmega": proxies/d/zero-peak-zeroomega.md
+              - "SwitchyOmega": proxies/d/feliscatus-switchyomega.md
+          - 面板与订阅工具:
+              - 分类总览: proxies/tools.md
+              - "MetaCubeXD": proxies/d/metacubexd.md
+              - "zashboard": proxies/d/zashboard.md
+              - "YACD": proxies/d/yacd.md
+              - "Yacd-meta": proxies/d/yacd-meta.md
+              - "3m-ui": proxies/d/3m-ui.md
+              - "daed": proxies/d/daed.md
+              - "Sub-Store": proxies/d/sub-store.md
+              - "Sublink Worker": proxies/d/sublink-worker.md
+              - "ConfigFlow": proxies/d/configflow.md
+              - "Script Hub": proxies/d/script-hub.md
+              - "SubCase": proxies/d/subcase.md
+              - "SubConverter": proxies/d/subconverter.md
+              - "gg": proxies/d/daeuniverse-gg.md
+              - "ProxyChains-NG (upstream)": proxies/d/rofl0r-proxychains-ng.md
+              - "tun2socks": proxies/d/xjasonlyu-tun2socks.md
+              - "Hev SOCKS5 Tunnel": proxies/d/heiher-hev-socks5-tunnel.md
+              - "Sub-Store Front End": proxies/d/sub-store-org-sub-store-front-end.md
+              - "Sub-Web": proxies/d/stilleshan-subweb.md
+              - "H UI": proxies/d/jonssonyan-h-ui.md
+              - "Blitz": proxies/d/returnfi-blitz.md
+              - "C³ CELERITY": proxies/d/clickdevtech-celerity-panel.md
+              - "v2ray-agent": proxies/d/mack-a-v2ray-agent.md
+              - "ProxySU": proxies/d/proxysu-proxysu.md
+              - "reality-ezpz": proxies/d/aleskxyz-reality-ezpz.md
+              - "Xray-script": proxies/d/zxcvos-xray-script.md
+              - "Xray-install": proxies/d/xtls-xray-install.md
+              - "Xray_bash_onekey": proxies/d/hello-yunshu-xray-bash-onekey.md
+          - 代理规则与脚本:
+              - 分类总览: proxies/rules.md
+              - "MetaCubeX/meta-rules-dat": proxies/d/meta-rules.md
+              - "Loyalsoldier/v2ray-rules-dat": proxies/d/v2ray-rules.md
+              - "SagerNet/sing-geosite": proxies/d/sing-geosite.md
+              - "SagerNet/sing-geoip": proxies/d/sing-geoip.md
+              - "DustinWin/ruleset_geodata": proxies/d/dustin-geodata.md
+              - "blackmatrix7/ios_rule_script": proxies/d/blackmatrix-rules.md
+              - "anti-AD": proxies/d/anti-ad.md
+              - "AWAvenue Ads Rule": proxies/d/awavenue.md
+              - "adblockfilters": proxies/d/adblockfilters.md
+              - "AdRules": proxies/d/adrules.md
+              - "Stash Override": proxies/d/stash-override.md
+              - "ACL4SSR": proxies/d/acl4ssr-acl4ssr.md
+              - "Loyalsoldier Clash Rules": proxies/d/loyalsoldier-clash-rules.md
+              - "YYDS Rules": proxies/d/666os-yyds.md
+              - "Sukka Rules": proxies/d/sukkaw-surge.md
+              - "NobyDa Scripts": proxies/d/nobyda-script.md
+              - "RuleGo": proxies/d/connershua-rulego.md
+              - "CHIZI v2ray-rules-dat": proxies/d/chizi-geodata.md
+              - "Senshinya Singbox Ruleset": proxies/d/senshinya-rules.md
+  - 代理导航:
+      - proxies-nav/index.md
+      - 导航与目录: proxies-nav/nav.md
+      - 评测与横评: proxies-nav/reviews.md
+      - 免费节点与订阅: proxies-nav/free.md
+      - 教程与知识库: proxies-nav/learn.md
+      - 配置模板与覆写脚本: proxies-nav/configs.md
+      - 检测与测速: proxies-nav/tools.md
+  - 资料推荐:
+      - archive/index.md
+  - 地图导航:
+      - maps/index.md
+      - 基础与综合:
+          - 坐标与定位工具: maps/guide.md
+          - 全球综合地图: maps/global.md
+          - 卫星影像与遥感: maps/satellite.md
+          - 地形与户外: maps/terrain.md
+      - 专题与生态:
+          - OSM 生态与编辑工具: maps/osm.md
+          - 专题图层: maps/layers.md
+          - 历史地图: maps/history.md
+          - 街景与照片: maps/streets.md
+          - 维基媒体地理项目: maps/wiki-geo.md
+          - 制图与 GIS 工具: maps/gis.md
+      - 实况 · 科学 · 环境:
+          - 实况追踪 · 航空: maps/live-air.md
+          - 实况追踪 · 航海: maps/live-sea.md
+          - 气象与自然现象: maps/weather.md
+          - 行星与天文: maps/space.md
+          - 环境 · 灾害 · 科研数据: maps/env.md
+          - 无线电与观测: maps/radio.md
+          - 动物与自然追踪: maps/wildlife.md
+      - 地区导航:
+          - 中国与港澳台: maps/china.md
+          - 东亚（日 / 韩 / 新）: maps/east-asia.md
+          - 欧洲各国官方地图: maps/europe.md
+          - 美洲与加拿大官方地图: maps/americas.md
+      - 趣味项目:
+          - 趣味与地理项目: maps/fun.md
+  - 网盘: storage.md
+  - 小帅书签:
+      - xiaoshuai/index.md
+      - imported/xs-skyi.md
+      - imported/xs-xiaoshuai.md
+      - imported/xs-xiyue.md
+      - imported/xs-qibaoay.md
+      - imported/xs-xiaojiwo.md
+      - imported/xs-lu.md
+      - imported/xs-gongzimo.md
+  - 奶酪书签:
+      - imported/rc-list.md
+      - imported/rc-search.md
+      - imported/rc-search-s02.md
+      - imported/rc-search-topics.md
+      - imported/rc-resources.md
+      - imported/rc-college.md
+      - 完整书签:
+          - imported/rc-bm-product.md
+          - imported/rc-bm-news.md
+          - imported/rc-bm-search.md
+          - imported/rc-bm-tools.md
+          - imported/rc-bm-office.md
+          - imported/rc-bm-philosophy.md
+          - imported/rc-bm-social.md
+          - imported/rc-bm-english.md
+          - imported/rc-bm-science.md
+          - imported/rc-bm-tech.md
+          - imported/rc-bm-dev.md
+          - imported/rc-bm-design.md
+          - imported/rc-bm-film.md
+          - imported/rc-bm-music.md
+          - imported/rc-bm-fun.md
+          - imported/rc-bm-literature.md
+          - imported/rc-bm-life.md
+  - 更多书签:
+      - more/index.md
+      - 阿虚同学储物间: more/axu.md
+      - 我的书签（it-cxy）: more/itcxy.md
+      - 豆瓣网络资源局: more/douban.md
+      - 图欧君的收藏夹: more/tuou.md
+      - 超3千TB 资源导航: more/tuostudy.md
+  - 书架:
+      - shelf.md
+      - 维基媒体家族: wikimedia.md
+      - 综合与社区百科: general.md
+      - 游戏百科: gaming.md
+      - 异常与创作: scp.md
+      - 幽默与怪奇: humor.md
+      - 影视与文学: media.md
+      - wiki 索引与农场: wiki-index.md
+      - 学术与科学: academic.md
+      - 计算机与技术: tech.md
+      - 世界大百科: world.md
+      - 垂直与专题百科: vertical.md
+      - 社区大条目: community.md
+  - 标签索引: tags.md
+  - 关于: about.md
+extra:
+  no_custom_search: true

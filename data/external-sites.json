@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "mode": "link_only",
+  "sites": {
+    "ausers": {
+      "mode": "link_only",
+      "name": "ausers · 代理客户端收集",
+      "url": "https://ausers.github.io/",
+      "description": "按平台整理的代理客户端、规则与入门教程。"
+    },
+    "chonglangbiji": {
+      "mode": "link_only",
+      "name": "冲浪笔记",
+      "url": "https://www.chonglangbiji.com/",
+      "description": "代理软件目录、配置排错、协议与安全使用笔记。"
+    },
+    "overoutes": {
+      "mode": "link_only",
+      "name": "OVEROUTES",
+      "url": "https://www.overoutes.com/",
+      "description": "代理协议、客户端配置与 VPS 部署教程。"
+    },
+    "ygpy": {
+      "mode": "link_only",
+      "name": "一个朋友 · 出海工具推荐",
+      "url": "https://ygpy.net/",
+      "description": "出海工具、代理软件与按月整理的公开试用记录。"
+    },
+    "xszn": {
+      "mode": "link_only",
+      "name": "行书指南",
+      "url": "https://xszn.org/zh/",
+      "description": "按用途分类的免费和开源软件清单。"
+    },
+    "vpsknow": {
+      "mode": "link_only",
+      "name": "VPSKnow",
+      "url": "https://vpsknow.com/",
+      "description": "VPS、网络服务评测与服务器使用指南。"
+    }
+  }
+}

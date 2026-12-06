@@ -1,0 +1,10 @@
+zensical==0.1.0
+zensical-ui==0.0.41
+mkdocs-material==9.8.0
+Markdown==3.11.2
+pymdown-extensions==12.3
+PyYAML==6.0.3
+requests==2.34.2
+beautifulsoup4>=4.13,<5
+lxml>=5,<7
+markdownify>=1,<2

@@ -1,0 +1,12 @@
+{
+  "name": "wolfe-bookmarks-build",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pinned build-only dependencies for the authenticated Pages adapter",
+  "scripts": {
+    "test": "node --test qa/cloud-router.test.mjs && python3 -B -m unittest discover -s qa -p test_pages_adapter.py -v"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}

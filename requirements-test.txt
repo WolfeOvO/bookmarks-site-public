@@ -1,0 +1,2 @@
+# Test-only browser dependency; never installed in the serving backend.
+playwright==1.65.2
